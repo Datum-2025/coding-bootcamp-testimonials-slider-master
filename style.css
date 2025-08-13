@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/*font-family: "Inter", sans-serif;*/
+:root{
+    --Blue950: hsl(240, 38%, 20%);
+    --Gray400: hsl(240, 18%, 77%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Inter", sans-serif; 
+}
+
+.image-container{
+    margin: 0 auto;
+    width: 327px;
+    height: 308px;
+    background-image: url(./images/pattern-bg.svg);
+    background-size: contain;
+    text-align: center;
+    padding-top: 30px;
+    position: relative;
+}
+.image-container .image{
+    width: 80%;
+    border-radius: 5px;
+}
+.image-container .arrows-container{
+    width: 80px;
+    height: 40px;
+    border-radius: 50px;
+    display: flex;
+    background-color: white;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 0 auto;box-shadow: 1px 1px 7px;
+}
+.image-container .arrow{
+    cursor: pointer;
+}
+
+.text-container{
+    margin-top: 25px;
+    padding-top: 37px;
+    position: relative;
+}
+.text-container .quotes{
+    width: 60px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    margin: 0 auto;
+}
+.text-container .user-testimonial{
+    width: 311px;
+    margin: 0 auto 19px;
+    font-size: 1.12rem;
+    line-height: 1.5rem;
+    text-align: center;
+    color: var(--Blue950);
+    font-weight: 300;
+}
+
+
+.user-details .user-name{
+    font-size: 0.9375rem;
+    text-align: center;
+    color: var(--Blue950);
+}
+.user-details .user-degree{
+    font-size: 0.9375rem;
+    text-align: center;
+    color: var(--Gray400);
+    margin-bottom: 60px;
+}
+
+footer{
+    background-image: url(./images/pattern-curve.svg);
+    height: 72px;
+    width: 285px;
+    background-size: cover;
+    position: absolute;
+    bottom: 0;
+}
+
+.attribution {
+     font-size: 11px; text-align: center;
+}
+.attribution a {
+     color: hsl(228, 45%, 44%); 
+}
+
+
+@media (min-width:800px){
+    .image-container{
+        width: 552px;
+        height: 515px;
+        padding-top: 44px;
+    }
+    .image-container .arrows-container{
+        width: 112px;
+        height: 56px;
+        padding: 0 22px;
+
+    }
+    .text-container .user-testimonial{
+        font-size: 1.58rem;
+        line-height: 2rem;
+        width: 450px;
+    }
+
+    .user-details .user-name{
+        font-size: 1.25rem;
+    }
+    .user-details .user-degree{
+        font-size: 1.25rem;
+    }
+}
+@media(min-width:1440px){
+    .testimonial{
+        width: 1297px;
+        height: 665px;
+        display: flex;
+        flex-direction: row-reverse;
+        margin: 50px auto 0;
+        position: relative;
+    }
+    .image-container{
+        margin: 0;
+        width: 702px;
+        height: 100%;
+        padding-top: 62px;
+    }
+    .image-container .arrows-container{
+        margin: unset;
+        left: 140px;
+    }
+    .text-container{
+        width: 635px;
+        height: 354px;
+        position: absolute;
+        left: 90px;
+        top: 130px;
+    }
+    .text-container .quotes{
+        width: 120px;
+        margin: unset;
+        left: 86px;
+    }
+    .text-container .user-testimonial{
+        text-align: left;
+        width: 100%;
+        font-size: 2rem;
+        line-height: 2.75rem;
+
+    }
+    .text-container .user-details{
+        display: flex;
+        gap: 10px;
+    }
+
+}
